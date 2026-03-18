@@ -1,0 +1,810 @@
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:02:54 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 27412@LAPTOP_AIMARALT
+
+[2026-03-04 20:02:54 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:02:54 #3 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 20:02:54 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:02:54 #5 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:02:54 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:03:24 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 14100@LAPTOP_AIMARALT
+
+[2026-03-04 20:03:24 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:03:24 #3 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 20:03:24 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:03:24 #5 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:03:24 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:10:23 #1 store] 
+Database 'C:\Users\Aimar Altuna\AppData\Local\Temp\market.odb' is opened by 6932@LAPTOP_AIMARALT
+
+[2026-03-04 20:10:23 #2 type.registry] 
+New type domain.User
+
+[2026-03-04 20:10:23 #3 type.registry] 
+New type domain.Seller
+
+[2026-03-04 20:10:23 #4 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:10:23 #5 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:10:23 #6 type.registry] 
+New type domain.Sale
+
+[2026-03-04 20:10:23 #7 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:10:23 #8 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-03-04 20:10:23 #9 type.registry] 
+New type java.util.ArrayList<domain.Sale>
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:11:09 #1 store] 
+Database 'C:\Users\Aimar Altuna\AppData\Local\Temp\market.odb' has been recovered (tr. 1-6)
+
+[2026-03-04 20:11:10 #2 store] 
+Database 'C:\Users\Aimar Altuna\AppData\Local\Temp\market.odb' is opened by 22020@LAPTOP_AIMARALT
+
+[2026-03-04 20:11:10 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:11:10 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:11:10 #5 type] 
+Type domain.Sale is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:25:07 #1 store] 
+Database 'C:\Temp\market26.odb' is opened by 19540@LAPTOP_AIMARALT
+
+[2026-03-04 20:25:07 #2 type.registry] 
+New type domain.User
+
+[2026-03-04 20:25:07 #3 type.registry] 
+New type domain.Seller
+
+[2026-03-04 20:25:07 #4 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:25:07 #5 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:25:07 #6 type.registry] 
+New type domain.Sale
+
+[2026-03-04 20:25:07 #7 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:25:07 #8 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-03-04 20:25:07 #9 type.registry] 
+New type java.util.ArrayList<domain.Sale>
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:25:41 #1 store] 
+Database 'C:\Temp\market26.odb' has been recovered (tr. 1-6)
+
+[2026-03-04 20:25:42 #2 store] 
+Database 'C:\Temp\market26.odb' is opened by 2936@LAPTOP_AIMARALT
+
+[2026-03-04 20:25:42 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:25:42 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:25:42 #5 type] 
+Type domain.Sale is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:29:45 #1 store] 
+Database 'C:\Temp\market26.odb' is opened by 27452@LAPTOP_AIMARALT
+
+[2026-03-04 20:29:45 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:29:45 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:29:46 #4 type] 
+Type domain.Sale is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:36:47 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' is opened by 20964@LAPTOP_AIMARALT
+
+[2026-03-04 20:36:47 #2 type.registry] 
+New type domain.User
+
+[2026-03-04 20:36:47 #3 type.registry] 
+New type domain.Seller
+
+[2026-03-04 20:36:47 #4 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:36:47 #5 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:36:47 #6 type.registry] 
+New type domain.Sale
+
+[2026-03-04 20:36:47 #7 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:36:48 #8 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-03-04 20:36:48 #9 type.registry] 
+New type java.util.ArrayList<domain.Sale>
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:37:01 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' has been recovered (tr. 1-6)
+
+[2026-03-04 20:37:01 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' is opened by 10204@LAPTOP_AIMARALT
+
+[2026-03-04 20:37:01 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:37:02 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:37:02 #5 type] 
+Type domain.Sale is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:37:11 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' is opened by 11636@LAPTOP_AIMARALT
+
+[2026-03-04 20:37:11 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:37:11 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:37:11 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:37:31 #5 type.registry] 
+New type domain.Buyer
+
+[2026-03-04 20:37:31 #6 type] 
+Type domain.Buyer is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:44:38 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' has been recovered (tr. 8-9)
+
+[2026-03-04 20:44:39 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' is opened by 6136@LAPTOP_AIMARALT
+
+[2026-03-04 20:44:39 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:44:39 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:44:39 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:44:39 #6 type] 
+Type domain.Buyer is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:46:43 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' is opened by 7492@LAPTOP_AIMARALT
+
+[2026-03-04 20:46:43 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:46:43 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:46:43 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:46:43 #5 type] 
+Type domain.Buyer is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:50:57 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' has been recovered (tr. 11-11)
+
+[2026-03-04 20:50:57 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\market26.odb' is opened by 5488@LAPTOP_AIMARALT
+
+[2026-03-04 20:50:57 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:50:57 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:50:57 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:50:57 #6 type] 
+Type domain.Buyer is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:55:36 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 21716@LAPTOP_AIMARALT
+
+[2026-03-04 20:55:36 #2 type.registry] 
+New type domain.User
+
+[2026-03-04 20:55:36 #3 type.registry] 
+New type domain.Seller
+
+[2026-03-04 20:55:36 #4 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:55:36 #5 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:55:36 #6 type.registry] 
+New type domain.Sale
+
+[2026-03-04 20:55:36 #7 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:55:36 #8 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-03-04 20:55:36 #9 type.registry] 
+New type java.util.ArrayList<domain.Sale>
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:56:02 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' has been recovered (tr. 1-6)
+
+[2026-03-04 20:56:02 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 16952@LAPTOP_AIMARALT
+
+[2026-03-04 20:56:02 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:56:02 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:56:02 #5 type] 
+Type domain.Sale is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:57:04 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 18396@LAPTOP_AIMARALT
+
+[2026-03-04 20:57:05 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:57:05 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:57:05 #4 type] 
+Type domain.Sale is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 20:57:18 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 12880@LAPTOP_AIMARALT
+
+[2026-03-04 20:57:18 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 20:57:18 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 20:57:18 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 20:57:57 #5 type.registry] 
+New type domain.Buyer
+
+[2026-03-04 20:57:57 #6 type] 
+Type domain.Buyer is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:02:43 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' has been recovered (tr. 10-11)
+
+[2026-03-04 21:02:43 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 23948@LAPTOP_AIMARALT
+
+[2026-03-04 21:02:43 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:02:43 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:02:43 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:02:43 #6 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:03:36 #7 type.registry] 
+New type domain.Oferta
+
+[2026-03-04 21:03:36 #8 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:06:30 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' has been recovered (tr. 28-31)
+
+[2026-03-04 21:06:30 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 19004@LAPTOP_AIMARALT
+
+[2026-03-04 21:06:30 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:06:30 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:06:30 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:06:30 #6 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:06:30 #7 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:07:46 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' has been recovered (tr. 32-32)
+
+[2026-03-04 21:07:46 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 15224@LAPTOP_AIMARALT
+
+[2026-03-04 21:07:46 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:07:46 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:07:46 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:07:46 #6 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:07:46 #7 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:13:46 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 14912@LAPTOP_AIMARALT
+
+[2026-03-04 21:13:46 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:13:46 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:13:46 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:13:46 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:13:46 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:15:11 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' has been recovered (tr. 33-33)
+
+[2026-03-04 21:15:11 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 24284@LAPTOP_AIMARALT
+
+[2026-03-04 21:15:11 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:15:11 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:15:11 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:15:11 #6 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:15:11 #7 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:16:38 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 16328@LAPTOP_AIMARALT
+
+[2026-03-04 21:16:38 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:16:39 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:16:39 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:16:39 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:16:39 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:17:32 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' has been recovered (tr. 34-34)
+
+[2026-03-04 21:17:32 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 12720@LAPTOP_AIMARALT
+
+[2026-03-04 21:17:32 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:17:32 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:17:32 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:17:32 #6 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:17:32 #7 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:22:27 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 28596@LAPTOP_AIMARALT
+
+[2026-03-04 21:22:27 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:22:27 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:22:27 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:22:27 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:22:27 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:23:13 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 22196@LAPTOP_AIMARALT
+
+[2026-03-04 21:23:13 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:23:13 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:23:13 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:23:13 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:23:13 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:25:37 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 13700@LAPTOP_AIMARALT
+
+[2026-03-04 21:25:38 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:25:38 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:25:38 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:25:38 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:25:38 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:27:33 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 26620@LAPTOP_AIMARALT
+
+[2026-03-04 21:27:33 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:27:33 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:27:33 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:27:33 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:27:33 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:28:58 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 1552@LAPTOP_AIMARALT
+
+[2026-03-04 21:28:58 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:28:58 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:28:58 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:28:58 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:28:58 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:29:06 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 17176@LAPTOP_AIMARALT
+
+[2026-03-04 21:29:06 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:29:06 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:29:06 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:29:06 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:29:06 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 21:29:14 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 21496@LAPTOP_AIMARALT
+
+[2026-03-04 21:29:14 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 21:29:14 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 21:29:14 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 21:29:14 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 21:29:14 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 22:57:13 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 26252@LAPTOP_AIMARALT
+
+[2026-03-04 22:57:13 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 22:57:13 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 22:57:13 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 22:57:13 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 22:57:13 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 22:57:49 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 20484@LAPTOP_AIMARALT
+
+[2026-03-04 22:57:49 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 22:57:49 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 22:57:49 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 22:57:49 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 22:57:50 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 22:59:55 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 25704@LAPTOP_AIMARALT
+
+[2026-03-04 22:59:56 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 22:59:56 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 22:59:56 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 22:59:56 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 22:59:56 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 23:00:40 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 26656@LAPTOP_AIMARALT
+
+[2026-03-04 23:00:41 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 23:00:41 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 23:00:41 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 23:00:41 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 23:00:41 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 23:01:14 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 26328@LAPTOP_AIMARALT
+
+[2026-03-04 23:01:14 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 23:01:14 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 23:01:14 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 23:01:14 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 23:01:14 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 23:02:15 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 22844@LAPTOP_AIMARALT
+
+[2026-03-04 23:02:15 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 23:02:15 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 23:02:15 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 23:02:15 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 23:02:15 #6 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 23:03:23 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' has been recovered (tr. 35-36)
+
+[2026-03-04 23:03:23 #2 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 14480@LAPTOP_AIMARALT
+
+[2026-03-04 23:03:23 #3 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 23:03:23 #4 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 23:03:23 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 23:03:23 #6 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 23:03:23 #7 type] 
+Type domain.Oferta is not enhanced.
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-03-04 23:11:40 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 29472@LAPTOP_AIMARALT
+
+[2026-03-04 23:11:40 #2 type] 
+Type domain.User is not enhanced.
+
+[2026-03-04 23:11:41 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-03-04 23:11:41 #4 type] 
+Type domain.Sale is not enhanced.
+
+[2026-03-04 23:11:41 #5 type] 
+Type domain.Buyer is not enhanced.
+
+[2026-03-04 23:11:41 #6 type] 
+Type domain.Oferta is not enhanced.
+

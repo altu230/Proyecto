@@ -1,0 +1,23 @@
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-02-23 18:54:56 #1 store] 
+Database 'C:\Users\Aimar Altuna\eclipse-workspacepmoo\Market26\src\main\resources\products.temp' is opened by 35288@LAPTOP_AIMARALT
+
+[2026-02-23 18:54:56 #2 type.registry] 
+New type domain.Seller
+
+[2026-02-23 18:54:56 #3 type] 
+Type domain.Seller is not enhanced.
+
+[2026-02-23 18:54:56 #4 type.registry] 
+New type domain.Sale
+
+[2026-02-23 18:54:56 #5 type] 
+Type domain.Sale is not enhanced.
+
+[2026-02-23 18:54:56 #6 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-02-23 18:54:56 #7 type.registry] 
+New type java.util.ArrayList<domain.Sale>
+
